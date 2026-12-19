@@ -2,7 +2,8 @@
 id: seed_integration_error
 type: runbook
 state: seed
-signature: null
+signature: "repair:*:integration_error"
+version: "1"
 tags: [integration, entity, api]
 integrations: [all]
 ha_version_min: null

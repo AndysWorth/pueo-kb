@@ -1,3 +1,15 @@
+---
+id: seed_ai_agent_ha
+type: runbook
+state: seed
+signature: "repair:ai_agent_ha:*"
+version: "1"
+tags: [ai_agent_ha, automation, companion, phantom_state]
+integrations: [ai_agent_ha]
+ha_version_min: null
+contributed_at: "2026-12-19"
+---
+
 # ai_agent_ha Companion Integration — Awareness and Diagnosis
 
 Trigger: ai_agent_ha installed, AI-created automation broken, ai_agent_auto_ automation not

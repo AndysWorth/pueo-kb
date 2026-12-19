@@ -2,7 +2,8 @@
 id: seed_pueo_log
 type: runbook
 state: seed
-signature: null
+signature: "pueo:log:*"
+version: "1"
 tags: [pueo, agent, loop]
 integrations: [all]
 ha_version_min: null

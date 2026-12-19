@@ -31,13 +31,25 @@ def main() -> int:
         return 1
 
     try:
-        entries = json.loads(manifest_path.read_text())
+        manifest = json.loads(manifest_path.read_text())
     except json.JSONDecodeError as e:
         print(f"ERROR: MANIFEST.json is not valid JSON: {e}", file=sys.stderr)
         return 1
 
-    if not isinstance(entries, list):
-        print("ERROR: MANIFEST.json must be a JSON array", file=sys.stderr)
+    # v1: a bare array of runbook entries. v2: {"manifest_version": 2, "runbooks": [...],
+    # "entries": [...]} (atomic entries, see scripts/build_manifest.py).
+    if isinstance(manifest, list):
+        entries = manifest
+    elif isinstance(manifest, dict) and manifest.get("manifest_version") == 2:
+        entries = manifest.get("runbooks")
+        if not isinstance(entries, list) or not isinstance(manifest.get("entries"), list):
+            print("ERROR: v2 MANIFEST.json needs 'runbooks' and 'entries' arrays", file=sys.stderr)
+            return 1
+    else:
+        print(
+            "ERROR: MANIFEST.json must be a JSON array (v1) or a manifest_version 2 object",
+            file=sys.stderr,
+        )
         return 1
 
     errors = []
