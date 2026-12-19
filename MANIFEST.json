@@ -1,1008 +1,1012 @@
-[
-  {
-    "id": "seed_ai_agent_ha",
-    "type": "runbook",
-    "path": "runbooks/seed_ai_agent_ha.md",
-    "sha256": "ea0798ec2293b173327f42a8b61ae001132a73e14391b5981775a66d80bc94d0",
-    "state": "seed",
-    "signature": "repair:ai_agent_ha:*",
-    "version": "1",
-    "tags": [
-      "ai_agent_ha",
-      "automation",
-      "companion",
-      "phantom_state"
-    ],
-    "integrations": [
-      "ai_agent_ha"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
+{
+  "manifest_version": 2,
+  "runbooks": [
+    {
+      "id": "seed_ai_agent_ha",
+      "type": "runbook",
+      "path": "runbooks/seed_ai_agent_ha.md",
+      "sha256": "ea0798ec2293b173327f42a8b61ae001132a73e14391b5981775a66d80bc94d0",
+      "state": "seed",
+      "signature": "repair:ai_agent_ha:*",
+      "version": "1",
+      "tags": [
+        "ai_agent_ha",
+        "automation",
+        "companion",
+        "phantom_state"
+      ],
+      "integrations": [
+        "ai_agent_ha"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_config_error",
+      "type": "runbook",
+      "path": "runbooks/seed_config_error.md",
+      "sha256": "740bb74c72dc8fea95b8d6d9c72a4bfd8c98052dc07ed9c7cd3bc0f517c65ecd",
+      "state": "seed",
+      "signature": "repair:*:invalid_config",
+      "version": "1",
+      "tags": [
+        "config",
+        "yaml",
+        "validation"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-09-15",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_device_offline",
+      "type": "runbook",
+      "path": "runbooks/seed_device_offline.md",
+      "sha256": "b21b557893974ab76d08a82c0cd63b646b5e6e33d14d21dd67dd31659acbd47a",
+      "state": "seed",
+      "signature": "device:offline:*",
+      "version": "1",
+      "tags": [
+        "device",
+        "offline",
+        "availability"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_device_offline_lifx",
+      "type": "runbook",
+      "path": "runbooks/seed_device_offline_lifx.md",
+      "sha256": "b7b3d3530af645d5a5a4a509817d4b4a9153f7600e2338fb83874791d76f5589",
+      "state": "seed",
+      "signature": "device:offline:lifx",
+      "version": "1",
+      "tags": [
+        "device",
+        "offline",
+        "lifx"
+      ],
+      "integrations": [
+        "lifx"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_device_post_restart",
+      "type": "runbook",
+      "path": "runbooks/seed_device_post_restart.md",
+      "sha256": "a25829690125dada87a42d0f849c99696f05bc5b2b2a912a9531b0fc3d18759d",
+      "state": "seed",
+      "signature": "device:offline:post_restart",
+      "version": "1",
+      "tags": [
+        "device",
+        "offline",
+        "restart"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_disk_space",
+      "type": "runbook",
+      "path": "runbooks/seed_disk_space.md",
+      "sha256": "29cc41a32472d47bc3e97ecd1be0c4f533a48ec3a67bcb593a29da9041cccfe1",
+      "state": "seed",
+      "signature": "host:disk:*",
+      "version": "1",
+      "tags": [
+        "disk",
+        "storage",
+        "backup",
+        "recorder"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-09-15",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_host_health",
+      "type": "runbook",
+      "path": "runbooks/seed_host_health.md",
+      "sha256": "de6af66dc131093406af0b6c1d7042f23ea46113e601cb2931618a7571347445",
+      "state": "seed",
+      "signature": "host:*:*",
+      "version": "1",
+      "tags": [
+        "host",
+        "health",
+        "supervisor"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_host_memory",
+      "type": "runbook",
+      "path": "runbooks/seed_host_memory.md",
+      "sha256": "a7921628246c662b7e59471f481a3739de4b1cbfc031e9085a536830f5f5bc9b",
+      "state": "seed",
+      "signature": "host:memory_pressure:*",
+      "version": "1",
+      "tags": [
+        "host",
+        "memory",
+        "pressure"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_host_no_backup",
+      "type": "runbook",
+      "path": "runbooks/seed_host_no_backup.md",
+      "sha256": "4a7e9f59281c65d586f7aebefeae0b34a0cad6753be399907e3909d735e3d9c5",
+      "state": "seed",
+      "signature": "host:resolution_issue:no_current_backup",
+      "version": "1",
+      "tags": [
+        "host",
+        "backup",
+        "supervisor"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_host_rpi_firmware",
+      "type": "runbook",
+      "path": "runbooks/seed_host_rpi_firmware.md",
+      "sha256": "533f548380a6562ed5846e73b293c6b45ee867a144fb621889066d0ecc3e5121",
+      "state": "seed",
+      "signature": "host:resolution_issue:rpi_firmware_update_blocked",
+      "version": "1",
+      "tags": [
+        "host",
+        "rpi",
+        "firmware"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_integration_error",
+      "type": "runbook",
+      "path": "runbooks/seed_integration_error.md",
+      "sha256": "6c4e95c46f84618e4ba65dd1178b9a6795fac274da440d897fd3acbddbe4da5b",
+      "state": "seed",
+      "signature": "repair:*:integration_error",
+      "version": "1",
+      "tags": [
+        "integration",
+        "entity",
+        "api"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-09-15",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_log_analysis",
+      "type": "runbook",
+      "path": "runbooks/seed_log_analysis.md",
+      "sha256": "4a6f74ced20ecb032e472599d3a796f8bcd99ae4ce5f7143d154ef4483435fd0",
+      "state": "seed",
+      "signature": "log:window:*",
+      "version": "1",
+      "tags": [
+        "log",
+        "analysis",
+        "triage"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-09-15",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_log_recurring",
+      "type": "runbook",
+      "path": "runbooks/seed_log_recurring.md",
+      "sha256": "d93b72b12c8f9469be38d85e88dfe10f0fa763e3a3f960bdac6d6626b29ef6df",
+      "state": "seed",
+      "signature": "log:*:*",
+      "version": "1",
+      "tags": [
+        "log",
+        "recurring",
+        "error"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_lovelace_config",
+      "type": "runbook",
+      "path": "runbooks/seed_lovelace_config.md",
+      "sha256": "e3774864fd1021098333b4876f140e43add0f859a6d1a86443edb8911111b882",
+      "state": "seed",
+      "signature": "lovelace:*:*",
+      "version": "1",
+      "tags": [
+        "lovelace",
+        "dashboard",
+        "entity"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_netalertx",
+      "type": "runbook",
+      "path": "runbooks/seed_netalertx.md",
+      "sha256": "d5d8827ca7e24bbdcd30164733a23515a888eda7523564cbb769dce1def2483b",
+      "state": "seed",
+      "signature": "netalertx:*:*",
+      "version": "1",
+      "tags": [
+        "netalertx",
+        "network",
+        "device"
+      ],
+      "integrations": [
+        "netalertx"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_notification_analysis",
+      "type": "runbook",
+      "path": "runbooks/seed_notification_analysis.md",
+      "sha256": "2d73ed881ea8bd0425ac828c5840c715bf9db0f93904eb42e1983d8eac31420d",
+      "state": "seed",
+      "signature": "notification:*",
+      "version": "1",
+      "tags": [
+        "notification",
+        "persistent"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_notification_http_login",
+      "type": "runbook",
+      "path": "runbooks/seed_notification_http_login.md",
+      "sha256": "8a3ef02128489bedad8aaa1ab828a896e50609ee5298e0be77c09b0ee53932b4",
+      "state": "seed",
+      "signature": "notification:http_login",
+      "version": "1",
+      "tags": [
+        "notification",
+        "security",
+        "http_login"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_pueo_log",
+      "type": "runbook",
+      "path": "runbooks/seed_pueo_log.md",
+      "sha256": "165f097670ed3f2ca3e87a24b0e802e24902a98b51a19a4c2b4fbe0e6507f913",
+      "state": "seed",
+      "signature": "pueo:log:*",
+      "version": "1",
+      "tags": [
+        "pueo",
+        "agent",
+        "loop"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-09-15",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_breaking_change",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_breaking_change.md",
+      "sha256": "48b38f2ba7889b1de292f76e07c2de19829db900dc3d8721a6e52d006d2528cd",
+      "state": "seed",
+      "signature": "repair:*:breaking_change",
+      "version": "1",
+      "tags": [
+        "repair",
+        "breaking_change",
+        "yaml"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_ha_alert",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_ha_alert.md",
+      "sha256": "e2eeef915c84b27fdf2763b0a49185cf92c28ed9eabf01f5b94a90d60bc1ac04",
+      "state": "seed",
+      "signature": "repair:homeassistant_alerts:*",
+      "version": "1",
+      "tags": [
+        "repair",
+        "security",
+        "alert"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_integration_disabled",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_integration_disabled.md",
+      "sha256": "41e4acc48a16d2b4bb3f1b71274f51e76ceae3fbdb60023f2544bebfbe398e14",
+      "state": "seed",
+      "signature": "repair:*:integration_disabled",
+      "version": "1",
+      "tags": [
+        "repair",
+        "integration",
+        "disabled"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_issue",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_issue.md",
+      "sha256": "c159e11cfd0eaee2833d5da7a83a705d6392009eb3875ecf534987cbf5e21455",
+      "state": "seed",
+      "signature": "repair:*:*",
+      "version": "1",
+      "tags": [
+        "repair",
+        "ha_repairs"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_reauth",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_reauth.md",
+      "sha256": "6b7ee1898bb209341d0830ae41def4bd9d9ed7e7f0b3ddcc2219494c8ea0d6c6",
+      "state": "seed",
+      "signature": "repair:*:config_entry_reauth",
+      "version": "1",
+      "tags": [
+        "repair",
+        "auth",
+        "oauth"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_reboot_required",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_reboot_required.md",
+      "sha256": "61258aa1177772e3b92cd492ac5ab17a6b26a474416a3e83849c742fc41ffccd",
+      "state": "seed",
+      "signature": "repair:*:reboot_required",
+      "version": "1",
+      "tags": [
+        "repair",
+        "reboot",
+        "os"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_restart_required",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_restart_required.md",
+      "sha256": "1a4fe3d686b232c2769535f95c133ad6a5953543944674f8c1fc10681a2831a8",
+      "state": "seed",
+      "signature": "repair:*:restart_required",
+      "version": "1",
+      "tags": [
+        "repair",
+        "restart",
+        "component"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_repair_sensor_statistics",
+      "type": "runbook",
+      "path": "runbooks/seed_repair_sensor_statistics.md",
+      "sha256": "ca7a3776a49751532799736cb2606b215afcf0b9ac7523fcd2e2fadfdaf11006",
+      "state": "seed",
+      "signature": "repair:sensor:statistics",
+      "version": "1",
+      "tags": [
+        "repair",
+        "sensor",
+        "statistics",
+        "units"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_setup_integration",
+      "type": "runbook",
+      "path": "runbooks/seed_setup_integration.md",
+      "sha256": "8e977d6f7606f2ce43190fff33417bc664dede251101b4ff30122ac6399b3dae",
+      "state": "seed",
+      "signature": "setup:integration:*",
+      "version": "1",
+      "tags": [
+        "setup",
+        "integration",
+        "config_flow"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_setup_noaa_it_all",
+      "type": "runbook",
+      "path": "runbooks/seed_setup_noaa_it_all.md",
+      "sha256": "5cdbdc68c61e29809246bd5553ad96a068d9422191c1012c504283f7d08e3d31",
+      "state": "seed",
+      "signature": "setup:integration:noaa_it_all",
+      "version": "1",
+      "tags": [
+        "setup",
+        "noaa",
+        "weather"
+      ],
+      "integrations": [
+        "noaa_it_all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_spook",
+      "type": "runbook",
+      "path": "runbooks/seed_spook.md",
+      "sha256": "f21bd29fb331c80f2df988e02aedb1843312cc66958bc218f673bbb854affc1c",
+      "state": "seed",
+      "signature": "repair:spook:*",
+      "version": "1",
+      "tags": [
+        "repair",
+        "spook",
+        "diagnostics"
+      ],
+      "integrations": [
+        "spook"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_addon",
+      "type": "runbook",
+      "path": "runbooks/seed_update_addon.md",
+      "sha256": "d98877fea0cf0d2183239c98bf2b019fff01a1bf2ae91f1be5dec5049d9f8b2a",
+      "state": "seed",
+      "signature": "update:addon:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "addon",
+        "breaking_change"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_addon_pueo_impact",
+      "type": "runbook",
+      "path": "runbooks/seed_update_addon_pueo_impact.md",
+      "sha256": "2b9f7c746e63415cc0507798297b7c7a49f7d1410525eb5179e22084ed0dbac5",
+      "state": "seed",
+      "signature": "update:addon_pueo:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "addon",
+        "pueo",
+        "impact"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_analysis",
+      "type": "runbook",
+      "path": "runbooks/seed_update_analysis.md",
+      "sha256": "f5f267e830184f669f31c60d995d8100e66cd203cd5bbf4f4fabb49dfe50f5ce",
+      "state": "seed",
+      "signature": "update:*:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "breaking_change",
+        "ha_os"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_bc",
+      "type": "runbook",
+      "path": "runbooks/seed_update_bc.md",
+      "sha256": "49501592284276020750d479e01924055735b2b193910c76889bbc8f2fa6f8d3",
+      "state": "seed",
+      "signature": "update:core_bc:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "core",
+        "breaking_change",
+        "assessment"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_core",
+      "type": "runbook",
+      "path": "runbooks/seed_update_core.md",
+      "sha256": "f87a060a5ef1fe8c75663a9f0b45ba1d3a84e1721d505dc0ce9c02bce6ad9061",
+      "state": "seed",
+      "signature": "update:core:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "core",
+        "breaking_change"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_device_firmware",
+      "type": "runbook",
+      "path": "runbooks/seed_update_device_firmware.md",
+      "sha256": "1d1f264897cab24b74e56f59c4d7e95c714dee80b6c774a26876437477ba24f1",
+      "state": "seed",
+      "signature": "update:device:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "device",
+        "firmware",
+        "matter",
+        "zigbee"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_hacs",
+      "type": "runbook",
+      "path": "runbooks/seed_update_hacs.md",
+      "sha256": "2633aef16ea1cb9da0ebc53e599a53af2c7a90980b626b8ace9f5b2b2affbf50",
+      "state": "seed",
+      "signature": "update:hacs_integration:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "hacs",
+        "custom_component"
+      ],
+      "integrations": [
+        "hacs"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_os",
+      "type": "runbook",
+      "path": "runbooks/seed_update_os.md",
+      "sha256": "c11a99a3cb8cd74e17f05142a4cd5724c5514ec8f4c159d3e3ac968a39d8dcbd",
+      "state": "seed",
+      "signature": "update:os:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "os",
+        "haos"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_pueo_impact",
+      "type": "runbook",
+      "path": "runbooks/seed_update_pueo_impact.md",
+      "sha256": "87f48d26138dfe2d782187648f93f23aca641db63349dd7844e91a617184b44d",
+      "state": "seed",
+      "signature": "update:core_pueo:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "core",
+        "pueo",
+        "impact"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_screening",
+      "type": "runbook",
+      "path": "runbooks/seed_update_screening.md",
+      "sha256": "8ca4cdf95f7fce1458dc8579ce85642d28de1bd089e29d03ba471b6b97f104e0",
+      "state": "seed",
+      "signature": "update:core_screen:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "core",
+        "screening",
+        "changelog"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
+    },
+    {
+      "id": "seed_update_supervisor",
+      "type": "runbook",
+      "path": "runbooks/seed_update_supervisor.md",
+      "sha256": "acf36183ef0445ea0d1ba612aa2236f011243db2b9ad6e3a6c48c16478407024",
+      "state": "seed",
+      "signature": "update:supervisor:*",
+      "version": "1",
+      "tags": [
+        "update",
+        "supervisor"
+      ],
+      "integrations": [
+        "all"
+      ],
+      "ha_version_min": null,
+      "ha_version_max": null,
+      "contributed_at": "2026-12-19",
+      "community_stats": {
+        "successes": 0,
+        "failures": 0,
+        "instances": 0
+      }
     }
-  },
-  {
-    "id": "seed_config_error",
-    "type": "runbook",
-    "path": "runbooks/seed_config_error.md",
-    "sha256": "740bb74c72dc8fea95b8d6d9c72a4bfd8c98052dc07ed9c7cd3bc0f517c65ecd",
-    "state": "seed",
-    "signature": "repair:*:invalid_config",
-    "version": "1",
-    "tags": [
-      "config",
-      "yaml",
-      "validation"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-09-15",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_device_offline",
-    "type": "runbook",
-    "path": "runbooks/seed_device_offline.md",
-    "sha256": "b21b557893974ab76d08a82c0cd63b646b5e6e33d14d21dd67dd31659acbd47a",
-    "state": "seed",
-    "signature": "device:offline:*",
-    "version": "1",
-    "tags": [
-      "device",
-      "offline",
-      "availability"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_device_offline_lifx",
-    "type": "runbook",
-    "path": "runbooks/seed_device_offline_lifx.md",
-    "sha256": "b7b3d3530af645d5a5a4a509817d4b4a9153f7600e2338fb83874791d76f5589",
-    "state": "seed",
-    "signature": "device:offline:lifx",
-    "version": "1",
-    "tags": [
-      "device",
-      "offline",
-      "lifx"
-    ],
-    "integrations": [
-      "lifx"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_device_post_restart",
-    "type": "runbook",
-    "path": "runbooks/seed_device_post_restart.md",
-    "sha256": "a25829690125dada87a42d0f849c99696f05bc5b2b2a912a9531b0fc3d18759d",
-    "state": "seed",
-    "signature": "device:offline:post_restart",
-    "version": "1",
-    "tags": [
-      "device",
-      "offline",
-      "restart"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_disk_space",
-    "type": "runbook",
-    "path": "runbooks/seed_disk_space.md",
-    "sha256": "29cc41a32472d47bc3e97ecd1be0c4f533a48ec3a67bcb593a29da9041cccfe1",
-    "state": "seed",
-    "signature": "host:disk:*",
-    "version": "1",
-    "tags": [
-      "disk",
-      "storage",
-      "backup",
-      "recorder"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-09-15",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_host_health",
-    "type": "runbook",
-    "path": "runbooks/seed_host_health.md",
-    "sha256": "de6af66dc131093406af0b6c1d7042f23ea46113e601cb2931618a7571347445",
-    "state": "seed",
-    "signature": "host:*:*",
-    "version": "1",
-    "tags": [
-      "host",
-      "health",
-      "supervisor"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_host_memory",
-    "type": "runbook",
-    "path": "runbooks/seed_host_memory.md",
-    "sha256": "a7921628246c662b7e59471f481a3739de4b1cbfc031e9085a536830f5f5bc9b",
-    "state": "seed",
-    "signature": "host:memory_pressure:*",
-    "version": "1",
-    "tags": [
-      "host",
-      "memory",
-      "pressure"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_host_no_backup",
-    "type": "runbook",
-    "path": "runbooks/seed_host_no_backup.md",
-    "sha256": "4a7e9f59281c65d586f7aebefeae0b34a0cad6753be399907e3909d735e3d9c5",
-    "state": "seed",
-    "signature": "host:resolution_issue:no_current_backup",
-    "version": "1",
-    "tags": [
-      "host",
-      "backup",
-      "supervisor"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_host_rpi_firmware",
-    "type": "runbook",
-    "path": "runbooks/seed_host_rpi_firmware.md",
-    "sha256": "533f548380a6562ed5846e73b293c6b45ee867a144fb621889066d0ecc3e5121",
-    "state": "seed",
-    "signature": "host:resolution_issue:rpi_firmware_update_blocked",
-    "version": "1",
-    "tags": [
-      "host",
-      "rpi",
-      "firmware"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_integration_error",
-    "type": "runbook",
-    "path": "runbooks/seed_integration_error.md",
-    "sha256": "6c4e95c46f84618e4ba65dd1178b9a6795fac274da440d897fd3acbddbe4da5b",
-    "state": "seed",
-    "signature": "repair:*:integration_error",
-    "version": "1",
-    "tags": [
-      "integration",
-      "entity",
-      "api"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-09-15",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_log_analysis",
-    "type": "runbook",
-    "path": "runbooks/seed_log_analysis.md",
-    "sha256": "912e83b8fecbbe07fcc36112adf4855ad841375e876bea2e9a545fb644b5dbce",
-    "state": "seed",
-    "signature": "log:window:*",
-    "version": "1",
-    "tags": [
-      "log",
-      "analysis",
-      "triage"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-09-15",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_log_recurring",
-    "type": "runbook",
-    "path": "runbooks/seed_log_recurring.md",
-    "sha256": "d93b72b12c8f9469be38d85e88dfe10f0fa763e3a3f960bdac6d6626b29ef6df",
-    "state": "seed",
-    "signature": "log:*:*",
-    "version": "1",
-    "tags": [
-      "log",
-      "recurring",
-      "error"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_lovelace_config",
-    "type": "runbook",
-    "path": "runbooks/seed_lovelace_config.md",
-    "sha256": "e3774864fd1021098333b4876f140e43add0f859a6d1a86443edb8911111b882",
-    "state": "seed",
-    "signature": "lovelace:*:*",
-    "version": "1",
-    "tags": [
-      "lovelace",
-      "dashboard",
-      "entity"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_netalertx",
-    "type": "runbook",
-    "path": "runbooks/seed_netalertx.md",
-    "sha256": "d5d8827ca7e24bbdcd30164733a23515a888eda7523564cbb769dce1def2483b",
-    "state": "seed",
-    "signature": "netalertx:*:*",
-    "version": "1",
-    "tags": [
-      "netalertx",
-      "network",
-      "device"
-    ],
-    "integrations": [
-      "netalertx"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_notification_analysis",
-    "type": "runbook",
-    "path": "runbooks/seed_notification_analysis.md",
-    "sha256": "2d73ed881ea8bd0425ac828c5840c715bf9db0f93904eb42e1983d8eac31420d",
-    "state": "seed",
-    "signature": "notification:*",
-    "version": "1",
-    "tags": [
-      "notification",
-      "persistent"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_notification_http_login",
-    "type": "runbook",
-    "path": "runbooks/seed_notification_http_login.md",
-    "sha256": "8a3ef02128489bedad8aaa1ab828a896e50609ee5298e0be77c09b0ee53932b4",
-    "state": "seed",
-    "signature": "notification:http_login",
-    "version": "1",
-    "tags": [
-      "notification",
-      "security",
-      "http_login"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_pueo_log",
-    "type": "runbook",
-    "path": "runbooks/seed_pueo_log.md",
-    "sha256": "165f097670ed3f2ca3e87a24b0e802e24902a98b51a19a4c2b4fbe0e6507f913",
-    "state": "seed",
-    "signature": "pueo:log:*",
-    "version": "1",
-    "tags": [
-      "pueo",
-      "agent",
-      "loop"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-09-15",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_breaking_change",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_breaking_change.md",
-    "sha256": "48b38f2ba7889b1de292f76e07c2de19829db900dc3d8721a6e52d006d2528cd",
-    "state": "seed",
-    "signature": "repair:*:breaking_change",
-    "version": "1",
-    "tags": [
-      "repair",
-      "breaking_change",
-      "yaml"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_ha_alert",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_ha_alert.md",
-    "sha256": "e2eeef915c84b27fdf2763b0a49185cf92c28ed9eabf01f5b94a90d60bc1ac04",
-    "state": "seed",
-    "signature": "repair:homeassistant_alerts:*",
-    "version": "1",
-    "tags": [
-      "repair",
-      "security",
-      "alert"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_integration_disabled",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_integration_disabled.md",
-    "sha256": "41e4acc48a16d2b4bb3f1b71274f51e76ceae3fbdb60023f2544bebfbe398e14",
-    "state": "seed",
-    "signature": "repair:*:integration_disabled",
-    "version": "1",
-    "tags": [
-      "repair",
-      "integration",
-      "disabled"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_issue",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_issue.md",
-    "sha256": "c159e11cfd0eaee2833d5da7a83a705d6392009eb3875ecf534987cbf5e21455",
-    "state": "seed",
-    "signature": "repair:*:*",
-    "version": "1",
-    "tags": [
-      "repair",
-      "ha_repairs"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_reauth",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_reauth.md",
-    "sha256": "6b7ee1898bb209341d0830ae41def4bd9d9ed7e7f0b3ddcc2219494c8ea0d6c6",
-    "state": "seed",
-    "signature": "repair:*:config_entry_reauth",
-    "version": "1",
-    "tags": [
-      "repair",
-      "auth",
-      "oauth"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_reboot_required",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_reboot_required.md",
-    "sha256": "61258aa1177772e3b92cd492ac5ab17a6b26a474416a3e83849c742fc41ffccd",
-    "state": "seed",
-    "signature": "repair:*:reboot_required",
-    "version": "1",
-    "tags": [
-      "repair",
-      "reboot",
-      "os"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_restart_required",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_restart_required.md",
-    "sha256": "1a4fe3d686b232c2769535f95c133ad6a5953543944674f8c1fc10681a2831a8",
-    "state": "seed",
-    "signature": "repair:*:restart_required",
-    "version": "1",
-    "tags": [
-      "repair",
-      "restart",
-      "component"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_repair_sensor_statistics",
-    "type": "runbook",
-    "path": "runbooks/seed_repair_sensor_statistics.md",
-    "sha256": "ca7a3776a49751532799736cb2606b215afcf0b9ac7523fcd2e2fadfdaf11006",
-    "state": "seed",
-    "signature": "repair:sensor:statistics",
-    "version": "1",
-    "tags": [
-      "repair",
-      "sensor",
-      "statistics",
-      "units"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_setup_integration",
-    "type": "runbook",
-    "path": "runbooks/seed_setup_integration.md",
-    "sha256": "8e977d6f7606f2ce43190fff33417bc664dede251101b4ff30122ac6399b3dae",
-    "state": "seed",
-    "signature": "setup:integration:*",
-    "version": "1",
-    "tags": [
-      "setup",
-      "integration",
-      "config_flow"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_setup_noaa_it_all",
-    "type": "runbook",
-    "path": "runbooks/seed_setup_noaa_it_all.md",
-    "sha256": "5cdbdc68c61e29809246bd5553ad96a068d9422191c1012c504283f7d08e3d31",
-    "state": "seed",
-    "signature": "setup:integration:noaa_it_all",
-    "version": "1",
-    "tags": [
-      "setup",
-      "noaa",
-      "weather"
-    ],
-    "integrations": [
-      "noaa_it_all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_spook",
-    "type": "runbook",
-    "path": "runbooks/seed_spook.md",
-    "sha256": "f21bd29fb331c80f2df988e02aedb1843312cc66958bc218f673bbb854affc1c",
-    "state": "seed",
-    "signature": "repair:spook:*",
-    "version": "1",
-    "tags": [
-      "repair",
-      "spook",
-      "diagnostics"
-    ],
-    "integrations": [
-      "spook"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_addon",
-    "type": "runbook",
-    "path": "runbooks/seed_update_addon.md",
-    "sha256": "d98877fea0cf0d2183239c98bf2b019fff01a1bf2ae91f1be5dec5049d9f8b2a",
-    "state": "seed",
-    "signature": "update:addon:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "addon",
-      "breaking_change"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_addon_pueo_impact",
-    "type": "runbook",
-    "path": "runbooks/seed_update_addon_pueo_impact.md",
-    "sha256": "2b9f7c746e63415cc0507798297b7c7a49f7d1410525eb5179e22084ed0dbac5",
-    "state": "seed",
-    "signature": "update:addon_pueo:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "addon",
-      "pueo",
-      "impact"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_analysis",
-    "type": "runbook",
-    "path": "runbooks/seed_update_analysis.md",
-    "sha256": "f5f267e830184f669f31c60d995d8100e66cd203cd5bbf4f4fabb49dfe50f5ce",
-    "state": "seed",
-    "signature": "update:*:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "breaking_change",
-      "ha_os"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_bc",
-    "type": "runbook",
-    "path": "runbooks/seed_update_bc.md",
-    "sha256": "49501592284276020750d479e01924055735b2b193910c76889bbc8f2fa6f8d3",
-    "state": "seed",
-    "signature": "update:core_bc:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "core",
-      "breaking_change",
-      "assessment"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_core",
-    "type": "runbook",
-    "path": "runbooks/seed_update_core.md",
-    "sha256": "f87a060a5ef1fe8c75663a9f0b45ba1d3a84e1721d505dc0ce9c02bce6ad9061",
-    "state": "seed",
-    "signature": "update:core:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "core",
-      "breaking_change"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_device_firmware",
-    "type": "runbook",
-    "path": "runbooks/seed_update_device_firmware.md",
-    "sha256": "1d1f264897cab24b74e56f59c4d7e95c714dee80b6c774a26876437477ba24f1",
-    "state": "seed",
-    "signature": "update:device:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "device",
-      "firmware",
-      "matter",
-      "zigbee"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_hacs",
-    "type": "runbook",
-    "path": "runbooks/seed_update_hacs.md",
-    "sha256": "2633aef16ea1cb9da0ebc53e599a53af2c7a90980b626b8ace9f5b2b2affbf50",
-    "state": "seed",
-    "signature": "update:hacs_integration:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "hacs",
-      "custom_component"
-    ],
-    "integrations": [
-      "hacs"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_os",
-    "type": "runbook",
-    "path": "runbooks/seed_update_os.md",
-    "sha256": "c11a99a3cb8cd74e17f05142a4cd5724c5514ec8f4c159d3e3ac968a39d8dcbd",
-    "state": "seed",
-    "signature": "update:os:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "os",
-      "haos"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_pueo_impact",
-    "type": "runbook",
-    "path": "runbooks/seed_update_pueo_impact.md",
-    "sha256": "87f48d26138dfe2d782187648f93f23aca641db63349dd7844e91a617184b44d",
-    "state": "seed",
-    "signature": "update:core_pueo:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "core",
-      "pueo",
-      "impact"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_screening",
-    "type": "runbook",
-    "path": "runbooks/seed_update_screening.md",
-    "sha256": "8ca4cdf95f7fce1458dc8579ce85642d28de1bd089e29d03ba471b6b97f104e0",
-    "state": "seed",
-    "signature": "update:core_screen:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "core",
-      "screening",
-      "changelog"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  },
-  {
-    "id": "seed_update_supervisor",
-    "type": "runbook",
-    "path": "runbooks/seed_update_supervisor.md",
-    "sha256": "acf36183ef0445ea0d1ba612aa2236f011243db2b9ad6e3a6c48c16478407024",
-    "state": "seed",
-    "signature": "update:supervisor:*",
-    "version": "1",
-    "tags": [
-      "update",
-      "supervisor"
-    ],
-    "integrations": [
-      "all"
-    ],
-    "ha_version_min": null,
-    "ha_version_max": null,
-    "contributed_at": "2026-12-19",
-    "community_stats": {
-      "successes": 0,
-      "failures": 0,
-      "instances": 0
-    }
-  }
-]
+  ],
+  "entries": []
+}
