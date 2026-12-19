@@ -8,7 +8,7 @@ on:
 
 jobs:
   validate:
-    name: Validate MANIFEST.json
+    name: Validate MANIFEST.json and lint seeds
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,5 +18,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install dependencies
+        run: pip install pyyaml pytest
+
       - name: Validate manifest
         run: python3 .github/workflows/validate_manifest.py
+
+      - name: Lint all seeds (B2 structural checks)
+        run: python3 scripts/lint_seeds.py --all
+
+      - name: Run scripts tests
+        run: pytest scripts/
