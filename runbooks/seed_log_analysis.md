@@ -2,7 +2,8 @@
 id: seed_log_analysis
 type: runbook
 state: seed
-signature: null
+signature: "log:window:*"
+version: "1"
 tags: [log, analysis, triage]
 integrations: [all]
 ha_version_min: null

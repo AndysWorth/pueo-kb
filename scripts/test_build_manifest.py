@@ -156,7 +156,20 @@ def test_build_manifest_single_seed(tmp_path):
     assert e["state"] == "seed"
     assert e["community_stats"] == {"successes": 0, "failures": 0, "instances": 0}
     assert len(e["sha256"]) == 64
+    assert "version" in e
     assert not warnings
+
+
+def test_build_manifest_version_field_propagated(tmp_path):
+    make_runbook(
+        tmp_path, "seed_v.md",
+        "id: seed_v\ntype: runbook\nstate: seed\nsignature: 'repair:*:*'\n"
+        "version: '1'\ntags: []\nintegrations: [all]\n",
+        "body",
+    )
+    entries, _ = build_manifest(tmp_path)
+    assert entries[0]["version"] == "1"
+    assert entries[0]["signature"] == "repair:*:*"
 
 
 def test_build_manifest_skips_no_frontmatter(tmp_path, capsys):

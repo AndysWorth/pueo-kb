@@ -15,6 +15,7 @@ class RunbookFrontmatter:
     type: str
     state: str
     signature: Optional[str] = None
+    version: Optional[str] = None
     tags: List[str] = field(default_factory=list)
     integrations: List[str] = field(default_factory=lambda: ["all"])
     ha_version_min: Optional[str] = None
@@ -70,6 +71,7 @@ class ManifestEntry:
     sha256: str
     state: str
     signature: Optional[str]
+    version: Optional[str]
     tags: List[str]
     integrations: List[str]
     ha_version_min: Optional[str]
@@ -85,6 +87,7 @@ class ManifestEntry:
             "sha256": self.sha256,
             "state": self.state,
             "signature": self.signature,
+            "version": self.version,
             "tags": self.tags,
             "integrations": self.integrations,
             "ha_version_min": self.ha_version_min,

@@ -2,7 +2,8 @@
 id: seed_disk_space
 type: runbook
 state: seed
-signature: null
+signature: "host:disk:*"
+version: "1"
 tags: [disk, storage, backup, recorder]
 integrations: [all]
 ha_version_min: null

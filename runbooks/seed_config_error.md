@@ -2,7 +2,8 @@
 id: seed_config_error
 type: runbook
 state: seed
-signature: null
+signature: "repair:*:invalid_config"
+version: "1"
 tags: [config, yaml, validation]
 integrations: [all]
 ha_version_min: null
